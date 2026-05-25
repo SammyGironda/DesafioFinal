@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+.venv/
+venv/
+env/
+
+# Base de datos / credenciales
+*.sqlite3
+.env.local
+.env.production
+
+# IDEs
+.vscode/
+.idea/
+
+# Archivos generados
+*.log
+*.xlsx
+*.pdf
+dist/
+build/
