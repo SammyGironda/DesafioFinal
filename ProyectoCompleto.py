@@ -1,5 +1,6 @@
 """
 =============================================================
+  NOMBRE: Samantha Rousse Gironda Mina 
   PROYECTO FINAL: Biomecánica Matemática
   Colibrí Gigante de los Andes Bolivianos (Patagona gigas)
   La Paz, Bolivia — Gestión I/2026
@@ -15,12 +16,7 @@ ESTRUCTURA DEL CÓDIGO:
   Fase 3 — Animación 2D del aleteo
 =============================================================
 """
-
-# ── Configuración de backend (compatible con VS Code, Spyder, terminal) ──────
 import matplotlib, sys, os
-# ── Selección automática de backend ──────────────────────────────────────────
-# En VS Code / Windows / Mac: elimina las siguientes líneas o deja Qt5Agg
-# En servidor o entorno sin pantalla: usa Agg automáticamente
 _display = os.environ.get('DISPLAY') or os.name == 'nt'
 if _display:
     try:
